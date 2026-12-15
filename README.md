@@ -9,14 +9,15 @@
   <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="100px" height="100px" alt="Wave" />
   <!-- 2. Dòng chữ gõ tự động (Đã mã hóa chuẩn tránh lỗi proxy GitHub) -->
   <a href="https://readme-typing-svg.demolab.com/demo/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=F5A97F&center=false&vCenter=true&multiline=true&repeat=true&width=500&height=130&lines=Hello+there!;I+am+nguyen0605;Passionate+Developer" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=F5A97F&center=false&vCenter=true&multiline=true&repeat=true&width=500&height=130&lines=Hello+there!;I+am+nguyen0605;Java+%26+Microservices" alt="Nguyên — Java and Microservices" />
   </a>
 
   <!-- Khung thông tin cá tính trong thẻ <pre> -->
   <pre>
-  🎓 Student / Developer @ YourUniversityOrCompany
-  💻 Focus: Fullstack Development • System Design
-  📖 Learning: Cloud Native • Microservices • AI Tools
+  🎓 IT student at PTIT • Backend Developer
+  💻 Java • Spring Boot • Microservices
+  📖 Learning how to define service boundaries and design REST APIs
+  🔎 Full-stack development • System design • Cloud native • AI tools
   🎮 Hobbies: Gaming • Anime • Music • Coding • Coffee ☕
   🐾 Pets: Cat lover 🐱 • Dog enthusiast 🐶
   </pre>
@@ -34,9 +35,13 @@
 ## Languages & Tools 🧑‍💻 🛠️ :
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Microservices-375A7F?style=for-the-badge" alt="Microservices" />
+  <br/>
+
   <!-- Hàng 1: Ngôn ngữ lập trình -->
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
@@ -45,7 +50,6 @@
   <!-- Hàng 2: Frameworks & Cloud -->
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="NodeJS" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <br/>
