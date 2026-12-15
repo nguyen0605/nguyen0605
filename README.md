@@ -66,9 +66,9 @@
 <!-- ========================================= -->
 <!-- CONTACT ME (Phong cách thân thiện)       -->
 <!-- ========================================= -->
-## Contact Me :
+## Contact Me
 
-*If you want to reach out to me about anything, be it some tech doubt, collaboration, or just to hangout and talk, feel free to ping me* 😃.
+*Feel free to message me if you have a coding question, want to work on a project together, or just want to chat!* 😃
 
 <p align="left">
   <a href="mailto:vudangnguyen206@gmail.com" target="_blank">
@@ -79,7 +79,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /> <code>dibu0605</code>
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /> Add me as <code>dibu0605</code>
 </p>
 
 <br/>
