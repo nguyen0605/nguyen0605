@@ -71,15 +71,10 @@
 *Feel free to message me if you have a coding question, want to work on a project together, or just want to chat!* 😃
 
 <p align="left">
-  <a href="mailto:vudangnguyen206@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/v%C5%A9-%C4%91%C4%83ng-nguy%C3%AAn-083806392/?isSelfProfile=true" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /> Add me as <code>dibu0605</code>
+  <a href="https://nguyenvu81.netlify.app/#contact"><img src="https://img.shields.io/badge/Portfolio-147D70?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:vudangnguyen206@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/v%C5%A9-%C4%91%C4%83ng-nguy%C3%AAn-083806392/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Discord-dibu0605-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord username dibu0605" />
 </p>
 
 <br/>
